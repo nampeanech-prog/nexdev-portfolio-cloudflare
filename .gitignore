@@ -1,0 +1,9 @@
+dist/
+.local-data/
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.zip

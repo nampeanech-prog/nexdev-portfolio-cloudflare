@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{META}}">
+<meta name="theme-color" content="#10131b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css"><script defer src="/script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell navbox">
+<a class="logo" href="#home" aria-label="{{BRAND}} home"><span class="logomark">{{BRAND_INITIAL}}<span>.</span></span> {{BRAND_LOGO}}<b>.</b></a>
+<nav id="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
+<div class="nav-actions"><button class="icon-btn" id="theme" aria-label="Switch to light theme" title="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button>{{HEADER_LINK}}<button id="menu" class="icon-btn menu" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div></header>
+<main id="main">
+<section class="hero shell" id="home">
+<div class="hero-copy"><p class="kicker"><span class="status"></span> {{KICKER}}</p>
+<h1>Hi, I'm <span>{{NAME}}</span></h1>
+<p class="hero-line">{{HEADLINE}}</p><p class="intro">{{INTRO}}</p>
+<div class="hero-actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn secondary" href="#contact">Let's connect</a></div>
+<div class="hero-social">{{SOCIAL}}</div>
+</div>
+<div class="hero-art" aria-label="Developer identity illustration">
+<div class="orbit"></div><div class="orbit orbit2"></div><div class="dot-grid"></div>
+<div class="code-window"><div class="window-bar"><span class="lights"><i></i><i></i><i></i></span><span>nexdev.ts</span><span class="code-badge">TS</span></div>
+<div class="code"><span class="line-no">01</span><span><em>const</em> <b>developer</b> = {</span><span class="line-no">02</span><span>&nbsp; name: <q>{{BRAND}}</q>,</span><span class="line-no">03</span><span>&nbsp; role: <q>{{CODE_ROLE}}</q>,</span><span class="line-no">04</span><span>&nbsp; interests: [</span><span class="line-no">05</span><span>&nbsp;&nbsp; <q>Web</q>, <q>Mobile</q>,</span><span class="line-no">06</span><span>&nbsp;&nbsp; <q>Software</q></span><span class="line-no">07</span><span>&nbsp; ],</span><span class="line-no">08</span><span>&nbsp; learning: <em>true</em></span><span class="line-no">09</span><span>}; <i class="cursor"></i></span></div></div>
+<div class="float-chip chip-top"><span>⌘</span> Create. Learn. Repeat.</div><div class="float-chip chip-bottom"><span>&lt;/&gt;</span> Building with purpose</div>
+<div class="art-footer">CODE IS A WAY TO CREATE.</div>
+</div></section>
+<div class="tech-strip"><div class="shell strip-inner"><span>MY TOOLKIT</span>{{TOOLKIT}}</div></div>
+<section class="section shell" id="work"><div class="section-heading"><div><p class="kicker">SELECTED PROJECTS</p><h2>Ideas, made real.</h2></div><p>Personal projects and university work that reflect my journey as a developer.</p></div>
+{{PROJECT_FILTERS}}<div class="projects">{{PROJECTS}}</div>{{ALL_PROJECTS}}
+</section>
+<section class="section about-section" id="about"><div class="shell about-layout"><div class="identity-panel">{{IDENTITY_VISUAL}}<div class="id-bottom"><div><b>{{FULL_NAME}}</b><span>{{ROLE}}</span></div><div class="flag" aria-label="{{LOCATION}}">{{FLAG}}</div></div></div><div><p class="kicker">A LITTLE ABOUT ME</p><h2>{{ABOUT_TITLE}}</h2><p>{{ABOUT_ONE}}</p><p>{{ABOUT_TWO}}</p>{{EDUCATION}}</div></div></section>
+<section class="section shell" id="experience">
+<div class="section-heading"><div><p class="kicker">EXPERIENCE &amp; PRACTICE</p><h2>Beyond the code.</h2></div><p>Combining technical problem-solving with thoughtful design.</p></div>
+<div class="experience-grid">{{EXPERIENCE}}</div>{{MORE_EXPERIENCE}}
+</section>
+<section class="section shell" id="stack"><div class="section-heading"><div><p class="kicker">TECH &amp; TOOLS</p><h2>What I work with.</h2></div><p>A growing toolkit for building on the web, on mobile, and beyond.</p></div><div class="stack-grid">{{SKILLS}}</div></section>
+<section id="contact" class="section contact-section"><div class="shell contact-inner"><p class="kicker">GET IN TOUCH</p><h2>Let's build<br><span>something together.</span></h2><p>{{CONTACT_TEXT}}</p><div class="hero-actions">{{CONTACT_LINKS}}</div></div></section>
+</main><footer class="shell footer"><a class="logo" href="#home"><span class="logomark">{{BRAND_INITIAL}}<span>.</span></span> {{BRAND_LOGO}}<b>.</b></a><p>© <span id="year">2026</span> {{FULL_NAME}} · {{LOCATION}}</p><div class="footer-links">{{ADMIN_LINK}}<a href="#home" class="back-top">Back to top</a></div></footer>
+</body></html>

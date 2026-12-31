@@ -1,0 +1,23 @@
+{
+ "profile": {
+  "name":"Nam Peanech","brand":"NexDev","role":"Computer Science student","location":"Cambodia","flag":"🇰🇭","headline":"Developer · IT Support · UX/UI Design",
+  "intro":"I turn curiosity into code, combining software development, IT Support and UX/UI Design to create practical, user-friendly digital experiences.",
+  "aboutTitle":"Always curious.\nAlways learning.",
+  "aboutOne":"I'm a Computer Science student from Cambodia with an interest in building practical digital products. I enjoy the process of understanding a problem, writing code, and refining the experience until it feels right.",
+  "aboutTwo":"My experience and learning span IT Support, UX/UI Design, web development, mobile apps, and databases. I’m developing my skills through hands-on projects, coursework, and experimentation.",
+  "github":"https://github.com/nampeanech-prog","linkedin":"https://www.linkedin.com/in/nam-peanech-44473041a","email":"","photo":"",
+  "contactText":"Have an idea, a project, or just want to talk tech? I'd love to connect.",
+  "toolkit":["HTML & CSS","JavaScript","Flutter / Dart","Python","Git & GitHub"]
+ },
+ "projects":[
+  {"title":"Study Time Tracker","category":"mobile","label":"Mobile application","description":"A Flutter study planner that combines task management, focus sessions, and progress tracking. Built with local data storage for learning and testing.","tags":["Flutter","Dart","Local storage"],"link":"https://github.com/nampeanech-prog/Tracking_Study_Time","linkLabel":"View source on GitHub","image":"","visual":"study","featured":true},
+  {"title":"Education Website","category":"web","label":"University project","description":"My first-year university final project: an educational site with programming-course pages and enrollment flows.","tags":["HTML","CSS","Bootstrap"],"link":"https://github.com/nampeanech-prog/Education-Website","linkLabel":"View source on GitHub","image":"","visual":"education","featured":false},
+  {"title":"Khmer Dub Studio","category":"prototype","label":"Python prototype","description":"An experimental video localization tool exploring audio extraction, timestamped Khmer translation, and video rendering. An in-development prototype, not a released application.","tags":["Python","MoviePy","Khmer localization"],"link":"","linkLabel":"View project","image":"","visual":"dubbing","featured":false}
+ ],
+ "experience":[
+  {"title":"IT Support","company":"","dates":"","label":"Technical support","description":"Solving technical problems and understanding how systems, devices, and networks work together.","tags":["Windows","Linux","Networking","Troubleshooting"],"icon":"support"},
+  {"title":"UX/UI Design","company":"","dates":"","label":"Product & interface design","description":"Designing clear, approachable interfaces and exploring mobile user journeys through wireframes, prototypes, and app concepts.","tags":["Figma","Wireframing","Prototyping","Mobile UI"],"icon":"design"}
+ ],
+ "education":[{"title":"Computer Science","school":"University studies","dates":"2024–Present","description":""}],
+ "skills":[{"title":"Web development","tags":["HTML","CSS","JavaScript","Bootstrap"],"icon":"code"},{"title":"Mobile & software","tags":["Flutter","Dart","C#","Java"],"icon":"mobile"},{"title":"Backend & tools","tags":["Python","Django","SQLite","Git","Linux","VS Code"],"icon":"backend"}]
+}
