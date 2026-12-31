@@ -1,22 +1,28 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "nexdev-portfolio",
-  "main": "dist/server/index.js",
-  "compatibility_date": "2026-11-02",
-  "workers_dev": true,
-  "preview_urls": false,
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "nexdev-portfolio-db",
-      "database_id": "PASTE_D1_DATABASE_ID_HERE",
-      "migrations_dir": "drizzle"
-    }
-  ],
-  "r2_buckets": [
-    {
-      "binding": "MEDIA",
-      "bucket_name": "nexdev-portfolio-media"
-    }
-  ]
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "nexdev-portfolio-cloudflare",
+	"main": "dist/server/index.js",
+	"compatibility_date": "2026-11-02",
+	"workers_dev": true,
+	"preview_urls": false,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "nexdev-portfolio-db",
+			"database_id": "586aba38-58c5-48d4-b671-81d3d24d0390",
+			"migrations_dir": "drizzle"
+		},
+		{
+			"binding": "nexdev_portfolio_db",
+			"database_name": "nexdev-portfolio-db",
+			"database_id": "586aba38-58c5-48d4-b671-81d3d24d0390",
+			"remote": true
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "MEDIA",
+			"bucket_name": "nexdev-portfolio-media"
+		}
+	]
 }
